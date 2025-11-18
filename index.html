@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотостудия "Улыбайся"</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <a href="/" class="logo">
+        <img src="images/logo.svg" alt="Логотип фотостудии 'Улыбайся'">
+      </a>
+      <nav class="nav">
+        <img src="images/logo.svg" alt="" class="nav-item__logo">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+          <li class="nav__item"><a href="#halls" class="nav__link">Залы</a></li>
+          <li class="nav__item"><a href="#equipment" class="nav__link">Оборудование</a></li>
+          <li class="nav__item"><a href="#works" class="nav__link">Работы</a></li>
+          <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
+          <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+          <li class="nav__item"><a href="#footer" class="nav__link">Контакты</a></li>
+        </ul>
+        <a href="+tel:" class="nav-item__tel">+7 (926) 677-83-33</a>
+      </nav>
+      <a href="tel:+79266778333" class="phone">+7 (926) 677-83-33</a>
+
+      <button class="burger-menu" aria-label="Меню">
+        <img src="images/burger.svg" alt="Бургер">
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- О нас -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__images">
+          <div class="about__image-wrapper">
+            <img src="images/about-1.png" alt="Фотостудия" class="about__image about__image--main">
+            <img src="images/about-1-hover.png" alt="Фотостудия" class="about__image about__image--hover">
+          </div>
+          <div class="about__image-wrapper">
+            <img src="images/about-2.png" alt="Фотостудия" class="about__image about__image--main">
+            <img src="images/about-2-hover.png" alt="Фотостудия" class="about__image about__image--hover">
+          </div>
+          <div class="about__image-wrapper">
+            <img src="images/about-3.png" alt="Фотостудия" class="about__image about__image--main">
+            <img src="images/about-3-hover.png" alt="Фотостудия" class="about__image about__image--hover">
+          </div>
+        </div>
+        <h2 class="section-title">О нас</h2>
+        <p class="about__description">
+          Фотостудия "Улыбайся" – арт-пространство для ваших идеальных кадров. 
+          Все залы фотостудии выполнены в различных интерьерных концепциях и стилистиках с использованием многообразия предметов интерьера. 
+          Мы создаем атмосферу, в которой каждый кадр раскрывает вашу уникальность и стиль.
+        </p>
+        <div class="advantages">
+          <div class="advantage">
+            <div class="advantage__icon">
+              <img src="images/advantage-1.svg" alt="Залы">
+            </div>
+            <p class="advantage__text">Современные<br> локации</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon">
+              <img src="images/advantage-2.svg" alt="Работы">
+            </div>
+            <p class="advantage__text">Опытные<br> фотографы</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon">
+              <img src="images/advantage-3.svg" alt="Оборудование">
+            </div>
+            <p class="advantage__text">Аренда<br> оборудования</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon">
+              <img src="images/advantage-4.svg" alt="Услуги">
+            </div>
+            <p class="advantage__text">Выездные<br> съемки</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Залы -->
+    <section class="halls" id="halls">
+      <div class="container">
+        <h2 class="section-title">Залы</h2>
+        <div class="halls__grid">
+          <div class="hall-card">
+            <div class="hall-card__image-wrapper">
+              <img src="images/hall-1.png" alt="Зал VOID" class="hall-card__image hall-card__image--main">
+              <img src="images/hall-1-hover.png" alt="Зал VOID" class="hall-card__image hall-card__image--hover">
+            </div>
+            <div class="hall-card__content">
+              <div class="hall-card__header">
+                <h3 class="hall-card__title">ЗАЛ VOID</h3>
+                <p class="hall-card__price">1400 руб./час</p>
+              </div>
+              <p class="hall-card__description">
+                Этот зал представляет собой прекрасное решение для творческих съемок на циклораме, особенно в случае сборных проектов. 
+                Студия предоставляет все необходимые возможности для создания уникальных и креативных кадров. 
+                Зал обладает достаточным пространством для видео и фото съемок.
+              </p>
+              <button class="button button--details open-modal" data-hall="1">Подробнее</button>
+            </div>
+          </div>
+
+          <div class="hall-card">
+            <div class="hall-card__image-wrapper">
+              <img src="images/hall-2.png" alt="Зал FORM" class="hall-card__image hall-card__image--main">
+              <img src="images/hall-2-hover.png" alt="Зал FORM" class="hall-card__image hall-card__image--hover">
+            </div>
+            <div class="hall-card__content">
+              <div class="hall-card__header">
+                <h3 class="hall-card__title">ЗАЛ FORM</h3>
+                <p class="hall-card__price">1800 руб./час</p>
+              </div>
+              <p class="hall-card__description">
+                Самый абстрактный зал в нашей студии, где можно переигрывать локации с разных сторон вновь и вновь. 
+                Зал является площадкой для нетипичных задумок, где можно воплотить любую креативную идею. 
+                Каждый уголок помещения наполнен необычными предметами декора, что создает уникальную атмосферу.
+              </p>
+              <button class="button button--details open-modal" data-hall="2">Подробнее</button>
+            </div>
+          </div>
+
+          <div class="hall-card">
+            <div class="hall-card__image-wrapper">
+              <img src="images/hall-3.png" alt="Зал SALTY" class="hall-card__image hall-card__image--main">
+              <img src="images/hall-3-hover.png" alt="Зал SALTY" class="hall-card__image hall-card__image--hover">
+            </div>
+            <div class="hall-card__content">
+              <div class="hall-card__header">
+                <h3 class="hall-card__title">ЗАЛ SALTY</h3>
+                <p class="hall-card__price">1900 руб./час</p>
+              </div>
+              <p class="hall-card__description">
+                Зал оформлен в стильном, минималистичном дизайне с использованием бело-серой гаммы. 
+                Фактурные стены создают интересный визуальный эффект и добавляют ощущение глубины. 
+                Лаконичная мебель, вписывающаяся в общую концепцию, подчеркивает сдержанность и элегантность помещения. 
+              </p>
+              <button class="button button--details open-modal" data-hall="3">Подробнее</button>
+            </div>
+          </div>
+
+          <div class="hall-card">
+            <div class="hall-card__image-wrapper">
+              <img src="images/hall-4.png" alt="Зал BETON" class="hall-card__image hall-card__image--main">
+              <img src="images/hall-4-hover.png" alt="Зал BETON" class="hall-card__image hall-card__image--hover">
+            </div>
+            <div class="hall-card__content">
+              <div class="hall-card__header">
+                <h3 class="hall-card__title">ЗАЛ BETON</h3>
+                <p class="hall-card__price">1900 руб./час</p>
+              </div>
+              <p class="hall-card__description">
+                Современный зал с огромным окном, вдохновленный урбанистикой большого города в сдержанной цветовой гамме. 
+                Обилие света, проникающего через окна, создает контраст с темной атмосферой помещения, добавляя ему характер. 
+                Стильная мебель, размещенная в зале, гармонично вписывается в концепцию зала.
+              </p>
+              <button class="button button--details open-modal" data-hall="4">Подробнее</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Оборудование -->
+    <section class="equipment" id="equipment">
+      <div class="container">
+        <h2 class="section-title">Оборудование</h2>
+        <div class="equipment__grid">
+          <div class="equipment-card">
+            <img src="images/equipment-1.jpeg" alt="Godox LanternBall 85 см" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">5 шт.</span>
+                <span class="equipment-card__price">600 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Godox LanternBall 85 см</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-2.jpeg" alt="Spotlight Godox линзой 26°" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">1 шт.</span>
+                <span class="equipment-card__price">800 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Spotlight Godox линзой 26°</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-3.jpg" alt="Стойка с редукторной колонной KUPO 483T 3 SCT Wind-Up" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">4 шт.</span>
+                <span class="equipment-card__price">500 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Стойка с редукторной колонной KUPO 483T 3 SCT Wind-Up</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-4.png" alt="Шторки тканевые Godox LanternBall 85 см" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">1 шт.</span>
+                <span class="equipment-card__price">1000 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Шторки тканевые Godox LanternBall 85 см</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-5.jpeg" alt="Godox SZ200 Bicolor фокусируемый" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">2 шт.</span>
+                <span class="equipment-card__price">1500 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Godox SZ200 Bicolor фокусируемый</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-6.jpeg" alt="Синхронизатор AirTTL-Canon" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">3 шт.</span>
+                <span class="equipment-card__price">1000 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Синхронизатор AirTTL-Canon</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-7.jpg" alt="Софтбокс Aputure Light Dome 150" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">1 шт.</span>
+                <span class="equipment-card__price">600 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Софтбокс Aputure Light Dome 150</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-8.webp" alt="Фон Colorama LL" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">10 шт.</span>
+                <span class="equipment-card__price">800 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Фон Colorama LL</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-9.jpg" alt="Фотозонт 185см серебро/черный" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">2 шт.</span>
+                <span class="equipment-card__price">700 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Фотозонт 185см серебро/черный</p>
+            </div>
+          </div>
+
+          <div class="equipment-card">
+            <img src="images/equipment-10.jpg" alt="Фрост рама 122*122см (плотность 1/4)" 
+              class="equipment-card__image">
+            <div class="equipment-card__info">
+              <div class="equipment-card__details">
+                <span class="equipment-card__count">1 шт.</span>
+                <span class="equipment-card__price">500 руб./час</span>
+              </div>
+              <p class="equipment-card__name">Фрост рама 122*122см (плотность 1/4)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Работы наших фотографов -->
+    <section class="works" id="works">
+      <div class="container">
+        <h2 class="section-title">Работы наших фотографов</h2>
+        <div class="works__grid">
+          <div class="work-card">
+            <div class="work-card__slider">
+              <div class="work-card__slides">
+                <img src="images/works-1-1.jpg" alt="Фотография" class="work-card__slide active"
+                    data-photographer="Мария Окунева" data-location="FORM">
+                <img src="images/works-1-2.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Мария Окунева" data-location="BETON">
+                <img src="images/works-1-3.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Мария Окунева" data-location="SALTY">
+                <img src="images/works-1-4.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Мария Окунева" data-location="SALTY">
+                <img src="images/works-1-5.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Мария Окунева" data-location="FORM">
+              </div>
+              <div class="work-card__dots">
+                <span class="work-card__dot active" data-index="0"></span>
+                <span class="work-card__dot" data-index="1"></span>
+                <span class="work-card__dot" data-index="2"></span>
+                <span class="work-card__dot" data-index="3"></span>
+                <span class="work-card__dot" data-index="4"></span>
+              </div>
+            </div>
+            <div class="work-card__info">
+              <p class="work-card__photographer">Фотограф: Мария Окунева</p>
+              <p class="work-card__location">Локация: FORM</p>
+            </div>
+          </div>
+
+          <div class="work-card">
+            <div class="work-card__slider">
+              <div class="work-card__slides">
+                <img src="images/works-2-1.jpg" alt="Фотография" class="work-card__slide active"
+                    data-photographer="Илья Шамров" data-location="SALTY">
+                <img src="images/works-2-2.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Илья Шамров" data-location="VOID">
+                <img src="images/works-2-3.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Илья Шамров" data-location="FORM">
+                <img src="images/works-2-4.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Илья Шамров" data-location="VOID">
+                <img src="images/works-2-5.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Илья Шамров" data-location="BETON">
+              </div>
+              <div class="work-card__dots">
+                <span class="work-card__dot active" data-index="0"></span>
+                <span class="work-card__dot" data-index="1"></span>
+                <span class="work-card__dot" data-index="2"></span>
+                <span class="work-card__dot" data-index="3"></span>
+                <span class="work-card__dot" data-index="4"></span>
+              </div>
+            </div>
+            <div class="work-card__info">
+              <p class="work-card__photographer">Фотограф: Илья Шамров</p>
+              <p class="work-card__location">Локация: SALTY</p>
+            </div>
+          </div>
+
+          <div class="work-card">
+            <div class="work-card__slider">
+              <div class="work-card__slides">
+                <img src="images/works-3-1.jpg" alt="Фотография" class="work-card__slide active"
+                    data-photographer="Алина Петрова" data-location="VOID">
+                <img src="images/works-3-2.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Алина Петрова" data-location="FORM">
+                <img src="images/works-3-3.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Алина Петрова" data-location="VOID">
+                <img src="images/works-3-4.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Алина Петрова" data-location="BETON">
+                <img src="images/works-3-5.jpg" alt="Фотография" class="work-card__slide"
+                    data-photographer="Алина Петрова" data-location="SALTY">
+              </div>
+              <div class="work-card__dots">
+                <span class="work-card__dot active" data-index="0"></span>
+                <span class="work-card__dot" data-index="1"></span>
+                <span class="work-card__dot" data-index="2"></span>
+                <span class="work-card__dot" data-index="3"></span>
+                <span class="work-card__dot" data-index="4"></span>
+              </div>
+            </div>
+            <div class="work-card__info">
+              <p class="work-card__photographer">Фотограф: Алина Петрова</p>
+              <p class="work-card__location">Локация: VOID</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Дополнительные услуги -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Дополнительные услуги</h2>
+        <div class="services__grid">
+          <div class="service-card">
+            <div class="service-card__slider">
+              <button class="service-card__arrow service-card__arrow--prev" aria-label="Предыдущее фото">
+                <svg width="30" height="56" viewBox="0 0 30 56" xmlns="http://www.w3.org/2000/svg">
+                  <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"
+                    d="M25.495 1.16973C26.2894 0.265751 27.6825 0.221478 28.5327 1.07319L28.7904 1.33137C29.735 2.27771 29.7349 3.81027 28.79 4.7564L9.10599 24.4674C7.15664 26.4194 7.15659 29.5814 9.10587 31.5335L28.7341 51.1899C29.7098 52.167 29.7097 53.7498 28.734 54.7268C27.7564 55.7057 26.17 55.7058 25.1923 54.7269L2.04181 31.5468C0.087101 29.5896 0.0929661 26.4172 2.0548 24.4617L25.495 1.16973Z"/>
+                </svg>
+              </button>
+              <div class="service-card__slides">
+                <img src="images/service-1-1.png" alt="Услуга" class="service-card__slide active">
+                <img src="images/service-1-2.png" alt="Услуга" class="service-card__slide">
+                <img src="images/service-1-3.png" alt="Услуга" class="service-card__slide">
+              </div>
+               <button class="service-card__arrow service-card__arrow--next" aria-label="Следующее фото">
+                <svg width="30" height="56" viewBox="0 0 30 56" xmlns="http://www.w3.org/2000/svg">
+                  <g transform="scale(-1,1) translate(-30,0)">
+                    <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"
+                      d="M25.495 1.16973C26.2894 0.265751 27.6825 0.221478 28.5327 1.07319L28.7904 1.33137C29.735 2.27771 29.7349 3.81027 28.79 4.7564L9.10599 24.4674C7.15664 26.4194 7.15659 29.5814 9.10587 31.5335L28.7341 51.1899C29.7098 52.167 29.7097 53.7498 28.734 54.7268C27.7564 55.7057 26.17 55.7058 25.1923 54.7269L2.04181 31.5468C0.087101 29.5896 0.0929661 26.4172 2.0548 24.4617L25.495 1.16973Z"/>
+                  </g>
+                </svg>
+              </button>
+            </div>
+            <div class="service-card__content">
+              <div class="service-card__header">
+                <h3 class="service-card__title">Создайте уникальные моменты в любом месте!</h3>
+                <p class="service-card__price">от 15 000 руб.</p>
+              </div>
+              <p class="service-card__description-1">
+                Наша услуга организации творческих пространств за пределами студии позволяет превратить любую локацию в идеальное место для съемки. 
+                Мы продумываем концепцию, подбираем реквизит и создаем атмосферу, чтобы ваши фотографии получились стильными и запоминающимися.
+              </p>
+              <p class="service-card__description-2">
+                Подходит для: Love Story, семейных съемок, fashion-проектов и рекламных фото.
+              </p>
+              <button class="button button--book--service" data-service="catering">Забронировать</button>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__slider">
+              <button class="service-card__arrow service-card__arrow--prev" aria-label="Предыдущее фото">
+                <svg width="30" height="56" viewBox="0 0 30 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M25.495 1.16973C26.2894 0.265751 27.6825 0.221478 28.5327 1.07319L28.7904 1.33137C29.735 2.27771 29.7349 3.81027 28.79 4.7564L9.10599 24.4674C7.15664 26.4194 7.15659 29.5814 9.10587 31.5335L28.7341 51.1899C29.7098 52.167 29.7097 53.7498 28.734 54.7268C27.7564 55.7057 26.17 55.7058 25.1923 54.7269L2.04181 31.5468C0.087101 29.5896 0.0929661 26.4172 2.0548 24.4617L25.495 1.16973Z"
+                    fill="currentColor"/>
+                </svg>
+              </button>
+              <div class="service-card__slides">
+                <img src="images/service-2-1.png" alt="Услуга" class="service-card__slide active">
+                <img src="images/service-2-2.png" alt="Услуга" class="service-card__slide">
+                <img src="images/service-2-3.png" alt="Услуга" class="service-card__slide">
+              </div>
+              <button class="service-card__arrow service-card__arrow--next" aria-label="Следующее фото">
+                <svg width="30" height="56" viewBox="0 0 30 56" xmlns="http://www.w3.org/2000/svg">
+                  <g transform="scale(-1,1) translate(-30,0)">
+                    <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"
+                      d="M25.495 1.16973C26.2894 0.265751 27.6825 0.221478 28.5327 1.07319L28.7904 1.33137C29.735 2.27771 29.7349 3.81027 28.79 4.7564L9.10599 24.4674C7.15664 26.4194 7.15659 29.5814 9.10587 31.5335L28.7341 51.1899C29.7098 52.167 29.7097 53.7498 28.734 54.7268C27.7564 55.7057 26.17 55.7058 25.1923 54.7269L2.04181 31.5468C0.087101 29.5896 0.0929661 26.4172 2.0548 24.4617L25.495 1.16973Z"/>
+                  </g>
+                </svg>
+              </button>
+            </div>
+            <div class="service-card__content">
+              <div class="service-card__header">
+                <h3 class="service-card__title">Яркие эмоции вашего события в каждом кадре!</h3>
+                <p class="service-card__price">от 8 500 руб.</p>
+              </div>
+              <p class="service-card__description-1">
+                Съемка выездных мероприятий позволяет сохранить лучшие моменты вашего праздника в любой локации. 
+                Наши фотографы передают атмосферу радости и эмоции гостей, создавая живые и красивые снимки. 
+                Мы обеспечиваем индивидуальный подход, чтобы каждое событие стало уникальным.
+              </p>
+              <p class="service-card__description-2">
+                Подходит для: свадеб, корпоративов, дней рождения, фестивалей и концертов.
+              </p>
+              <button class="button button--book--service" data-service="balloons">Забронировать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">FAQ</h2>
+        <div class="faq__list">
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Где находится ваша студия?</h3>
+              <button class="faq__toggle">
+                <img src="images/Vector.svg" alt="Открыть">
+              </button>
+            </div>
+            <div class="faq__answer">
+              <hr class="faq__line">
+              <p>
+                Наша студия расположена по адресу: Башиловская ул. 22, здание завода "СВОБОДА", 9 этаж, Москва.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>У вас есть парковка?</h3>
+              <button class="faq__toggle">
+                <img src="images/Vector.svg" alt="Открыть">
+              </button>
+            </div>
+            <div class="faq__answer">
+              <hr class="faq__line">
+              <p>
+                Да, у нас есть парковка. Для этого вам необходимо заранее оформить пропуск на парковку через администратора по номеру +79299142029. 
+                Стоимость парковочного места: Заезд на территорию для разгрузки – 200 рублей; Парковка – 400 рублей за смену. 
+                Кроме того, вдоль улицы Башиловская есть муниципальная парковка, стоимость которой составляет 150 рублей за час.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Нужна ли предоплата?</h3>
+              <button class="faq__toggle">
+                <img src="images/Vector.svg" alt="Открыть">
+              </button>
+            </div>
+            <div class="faq__answer">
+              <hr class="faq__line">
+              <p>
+                Да, предоплата необходима во всех случаях, включая бронирования день в день. 
+                При бронировании на сайте и по телефону предоплата составляет 50%. 
+                При бронировании часовых съемок по телефону или при оплате на расчетный счет предоплата составляет 100%.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Есть ли у вас дополнительное оборудование для съемок?</h3>
+              <button class="faq__toggle">
+                <img src="images/Vector.svg" alt="Открыть">
+              </button>
+            </div>
+            <div class="faq__answer">
+              <hr class="faq__line">
+              <p>
+                Да, в нашей студии вы можете арендовать дополнительное оборудование сверх того, что уже имеется в зале, за дополнительную плату. 
+                Для ознакомления с доступным оборудованием, пожалуйста, посетите раздел "Оборудование" на нашем сайте.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Как отменить или перенести бронирование?</h3>
+              <button class="faq__toggle">
+                <img src="images/Vector.svg" alt="Открыть">
+              </button>
+            </div>
+            <div class="faq__answer">
+              <hr class="faq__line">
+              <p>
+                Вы можете отменить съемку без потери предоплаты, если сделаете это за 72 часа до назначенной даты.  
+                Если же вы хотите перенести бронирование, это можно сделать за 24 часа до съемки. 
+                Учтите, что перенос возможен только один раз. 
+                Для выполнения отмены или переноса, пожалуйста, просто свяжитесь с нами.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Мне нужно брать с собой сменную обувь?</h3>
+              <button class="faq__toggle">
+                <img src="images/Vector.svg" alt="Открыть">
+              </button>
+            </div>
+            <div class="faq__answer">
+              <hr class="faq__line">
+              <p>
+                Да, в нашей студии необходимо находиться в сменной обуви. 
+                Если у вас её нет, вы можете воспользоваться бахилами, которые есть в каждом зале. 
+                Мы стремимся поддерживать чистоту в студии, поэтому, если у вас нет сменной обуви, можно протереть подошву и заклеить её малярным скотчем — он бесплатно предоставлен на стенде в зале.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Контакты -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <h2 class="section-title">Мы на карте</h2>
+      <div class="contacts__content">
+        <div class="contacts__map"></div>
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?ll=37.575316%2C55.802619&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1Njc1NTE0MhJB0KDQvtGB0YHQuNGPLCDQnNC-0YHQutCy0LAsINCR0LDRiNC40LvQvtCy0YHQutCw0Y8g0YPQu9C40YbQsCwgMjIiCg0gTRZCFeI1X0I%2C&z=16.62"
+          width="100%" height="400" style="position:relative;"></iframe>
+      </div>
+      <div class="contacts__info">
+        <div class="contacts__social">
+          <p class="contacts__subtitle">Наши соц. сети</p>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Телеграм">
+              <img src="images/tg.svg" alt="Телеграм" />
+            </a>
+            <a href="#" class="social-icon" aria-label="Инстаграм">
+              <img src="images/inst.svg" alt="Инстаграм" />
+            </a>
+            <a href="#" class="social-icon" aria-label="Вконтакте">
+              <img src="images/vk.svg" alt="Вконтакте" />
+            </a>
+          </div>
+        </div>
+        <div class="contacts__links--wrap">
+          <div class="contacts__address contacts__address--wrap">
+            <p class="contacts__text">ул. Башиловская 22</p>
+            <div class="vertical__line"></div>
+          </div>
+          <div class="contacts__links">
+            <p class="contacts__text">
+              <a href="mailto:PH_smile@gmail.com">PH_smile@gmail.com</a><br>
+              <span class="contacts__link-label">написать письмо</span>
+            </p>
+            <p class="contacts__text">
+              <a href="tel:+79266778333">8 (926) 677 - 83 - 33</a><br>
+              <span class="contacts__link-label">заказать звонок</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальные окна -->
+  <div class="modal" id="bookingModal">
+    <div class="modal--content">
+      <button class="modal--close">
+        <svg class="close-icon" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0H50V40C50 45.5228 45.5228 50 40 50H10C4.47715 50 0 45.5228 0 40V0Z" fill="#3F3F3F"/>
+          <path d="M37.4964 32.7519L29.2434 25.0018L37.4934 17.2532L33.2529 13.2676L24.9984 21.0162L16.7454 13.2676L12.5034 17.2532L20.7534 25.0018L12.5034 32.7505L16.7484 36.7332L24.9984 28.9846L33.2484 36.7332L37.4964 32.7519Z" fill="white"/>
+        </svg>
+      </button>
+      <h2 class="modal--title">Забронируй зал для идеальной съемки!</h2>
+      <p class="modal-text">Оставьте свои контактные данные, и наши менеджеры свяжутся с вами, чтобы подобрать удобную дату и время для фотосессии.</p>
+      <form class="booking-form" id="bookingForm">
+        <div class="form-group">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" name="name" placeholder="Имя" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Номер телефона</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+        </div>
+        <button type="submit" class="button button--book--finish">Забронировать</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal modal--info" id="info1">
+    <div class="modal--content2">
+      <button class="modal--close">
+        <svg class="close-icon" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0H50V40C50 45.5228 45.5228 50 40 50H10C4.47715 50 0 45.5228 0 40V0Z" fill="#3F3F3F"/>
+          <path d="M37.4964 32.7519L29.2434 25.0018L37.4934 17.2532L33.2529 13.2676L24.9984 21.0162L16.7454 13.2676L12.5034 17.2532L20.7534 25.0018L12.5034 32.7505L16.7484 36.7332L24.9984 28.9846L33.2484 36.7332L37.4964 32.7519Z" fill="white"/>
+        </svg>
+      </button>
+      <h2 class="modal--title">Зал VOID</h2>
+      <p class="modal-text0">Зал:</p>
+      <p class="modal-text2">Площадь зала 58кв.м. Окно размером 5,6×2,8м. </p>
+      <p class="modal-text0">Интерьер:</p>
+      <p class="modal-text2">Кресло облако 1,2м.; Черное футуристическое кресло; Стена с геометрическими конструкциями и нержавеющей стали; Черный диван, торшер, газетница, пальма; Тележка и дискошары.</p>
+      <p class="modal-text0">Оборудование:</p>
+      <p class="modal-text2">Два источника импульсного света Profoto.</p>
+      <form class="booking-form" id="bookingForm1">
+        <button type="submit" class="button button--book">Забронировать</button>
+      </form>
+    </div>
+  </div>
+  <div class="modal modal--info" id="info2">
+    <div class="modal--content2">
+      <button class="modal--close">
+        <svg class="close-icon" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0H50V40C50 45.5228 45.5228 50 40 50H10C4.47715 50 0 45.5228 0 40V0Z" fill="#3F3F3F"/>
+          <path d="M37.4964 32.7519L29.2434 25.0018L37.4934 17.2532L33.2529 13.2676L24.9984 21.0162L16.7454 13.2676L12.5034 17.2532L20.7534 25.0018L12.5034 32.7505L16.7484 36.7332L24.9984 28.9846L33.2484 36.7332L37.4964 32.7519Z" fill="white"/>
+        </svg>
+      </button>
+      <h2 class="modal--title">Зал FORM</h2>
+      <p class="modal-text0">Зал:</p>
+      <p class="modal-text2">Площадь зала 58кв.м. Окно размером 5,6×2,8м. </p>
+      <p class="modal-text0">Интерьер:</p>
+      <p class="modal-text2">Кресло облако 1,2м.; Черное футуристическое кресло; Стена с геометрическими конструкциями и нержавеющей стали; Черный диван, торшер, газетница, пальма; Тележка и дискошары.</p>
+      <p class="modal-text0">Оборудование:</p>
+      <p class="modal-text2">Два источника импульсного света Profoto.</p>
+      <form class="booking-form" id="bookingForm2">
+        <button type="submit" class="button button--book">Забронировать</button>
+      </form>
+    </div>
+  </div>
+  <div class="modal modal--info" id="info3">
+    <div class="modal--content2">
+      <button class="modal--close">
+        <svg class="close-icon" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0H50V40C50 45.5228 45.5228 50 40 50H10C4.47715 50 0 45.5228 0 40V0Z" fill="#3F3F3F"/>
+          <path d="M37.4964 32.7519L29.2434 25.0018L37.4934 17.2532L33.2529 13.2676L24.9984 21.0162L16.7454 13.2676L12.5034 17.2532L20.7534 25.0018L12.5034 32.7505L16.7484 36.7332L24.9984 28.9846L33.2484 36.7332L37.4964 32.7519Z" fill="white"/>
+        </svg>
+      </button>
+      <h2 class="modal--title">Зал SALTY</h2>
+      <p class="modal-text0">Зал:</p>
+      <p class="modal-text2">Площадь зала 58кв.м. Окно размером 5,6×2,8м.</p>
+      <p class="modal-text0">Интерьер:</p>
+      <p class="modal-text2">Черный кожаный диван; Два металлических торшера , Зеркальный стол; Дизайнерское кресло; Прозрачный журнальный столик; Стены: белая, серая бетонная и серая под плитку</p>
+      <p class="modal-text0">Оборудование:</p>
+      <p class="modal-text2">Два источника импульсного света Profoto.</p>
+      <form class="booking-form" id="bookingForm3">
+        <button type="submit" class="button button--book">Забронировать</button>
+      </form>
+    </div>
+  </div>
+  <div class="modal modal--info" id="info4">
+    <div class="modal--content2">
+      <button class="modal--close">
+        <svg class="close-icon" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0H50V40C50 45.5228 45.5228 50 40 50H10C4.47715 50 0 45.5228 0 40V0Z" fill="#3F3F3F"/>
+          <path d="M37.4964 32.7519L29.2434 25.0018L37.4934 17.2532L33.2529 13.2676L24.9984 21.0162L16.7454 13.2676L12.5034 17.2532L20.7534 25.0018L12.5034 32.7505L16.7484 36.7332L24.9984 28.9846L33.2484 36.7332L37.4964 32.7519Z" fill="white"/>
+        </svg>
+      </button>
+      <h2 class="modal--title">Зал BETON</h2>
+      <p class="modal-text0">Зал:</p>
+      <p class="modal-text2">Площадь зала 37кв.м. Окно размером 5,6×2,8м. </p>
+      <p class="modal-text0">Интерьер:</p>
+      <p class="modal-text2">Велюровый диван 2,6м.; Дерево оливы; Стеклянный прозрачный стол с декором (ретро-телефон, факс, книги, календарь) и офисное черное кресло; Стеллаж из бетонных блоков; Ширма из металла.</p>
+      <p class="modal-text0">Оборудование:</p>
+      <p class="modal-text2">Оборудование: Два источника импульсного света Profoto.</p>
+      <form class="booking-form" id="bookingForm4">
+        <button type="submit" class="button button--book">Забронировать</button>
+      </form>
+    </div>
+  </div>
+  <div class="modal-overlay"></div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/sliders.js"></script>
+  <script src="js/faq.js"></script>
+</body>
+</html>

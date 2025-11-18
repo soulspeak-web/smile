@@ -1,0 +1,21 @@
+/* Подключение шрифтов Unbounded */
+@font-face {
+     font-family: 'Unbounded-Regular';
+     src: url('../fonts/Unbounded-Regular.ttf');
+     font-style: normal;
+     font-display: swap;
+}
+
+@font-face {
+     font-family: 'Unbounded-Medium'; /* Medium */
+     src: url('../fonts/Unbounded-Medium.ttf');
+     font-style: normal;
+     font-display: swap;
+}
+
+@font-face {
+     font-family: 'Unbounded-SemiBold'; /* SemiBold */
+     src: url('../fonts/Unbounded-SemiBold.ttf');
+     font-style: normal;
+     font-display: swap;
+}

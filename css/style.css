@@ -1,0 +1,797 @@
+/* ---------------------------------------БАЗОВЫЕ СТИЛИ--------------------------------------- */
+:root {
+  --color-black: #000000; 
+  --color-dark-gray: #353535; 
+  --color-gray: #3F3F3F;
+  --color-gray-rgb: 63, 63, 63; /* RGB значения для серого цвета */
+  --color-white: #ffffff; 
+  --color-yellow: #FDE910; 
+  --color-yellow-light: #FEF37A; 
+  --color-yellow-dark: #FDE144; 
+  --font-regular: 'Unbounded-Regular';
+  --font-medium: 'Unbounded-Medium';
+  --font-semibold: 'Unbounded-SemiBold';
+}
+
+* {
+  box-sizing: border-box; /* Все размеры элемента (ширина и высота) учитывают внутренние отступы (padding) и границы (border) */
+  margin: 0; /* Убираем внешние отступы по умолчанию */
+  padding: 0; /* Убираем внутренние отступы по умолчанию */
+}
+
+html {
+  scroll-behavior: smooth; /* Плавная прокрутка при переходе к якорям */
+}
+
+body {
+  font-family: var(--font-medium);
+  line-height: 1.5; /* Межстрочный интервал */
+}
+
+a {
+  color: var(--color-yellow);
+  text-decoration: none; /* Убираем подчёркивание у ссылок */
+  transition: color 0.3s ease; 
+}
+
+a:hover {
+  color: var(--color-yellow-dark); 
+}
+
+ul {
+  list-style: none; /* Убираем маркеры у списков */
+}
+
+img {
+  max-width: 100%; /* Изображения не выходят за пределы родителя */
+  height: auto; /* Высота рассчитывается автоматически по ширине */ 
+  display: block; /* Изображение как блочный элемент (убирает отступы снизу) */
+}
+
+input {
+  font-size: 16px;
+  color: var(--color-yellow);
+}
+
+.container {
+  max-width: 1380px; /* Максимальная ширина контейнера */
+  margin: 0 auto; /* Центрирование по горизонтали */
+  padding: 0 20px; /* Внутренние отступы слева и справа */
+}
+
+.section-title { /* ЗАГОЛОВОК СЕКЦИИ */
+  font-family: var(--font-semibold);
+  font-size: 36px;
+  margin-bottom: 25px; /* Отступ снизу */
+  text-align: center; /* Выравнивание по центру */
+  text-transform: uppercase; /* Преобразование текста в верхний регистр */
+  color: var(--color-yellow); 
+}
+
+section {
+  padding: 50px 0; /* Отступ сверху и снизу секции */
+}
+
+.button {
+  all: unset;
+  display: inline-block; /* Кнопка как строчно-блочный элемент */
+  background-color: var(--color-yellow); 
+  color: var(--color-black); 
+  font-family: var(--font-medium);
+  font-size: 20px;
+  text-transform: uppercase; 
+  text-align: center;
+  border: none; 
+  border-radius: 10px; /* Скругление углов */
+  cursor: pointer; /* Курсор при наведении — "рука" */
+  transition: all 0.3s ease; 
+  width: 300px; 
+  height: 60px; 
+}
+
+.button:hover { /* Наведение */
+  background-color: var(--color-yellow-dark); 
+}
+
+.button:active { /* Нажатие */
+  background-color: var(--color-yellow-light); 
+}
+
+.button--details {
+  background-color: var(--color-white); 
+  border: 3px solid var(--color-yellow); 
+  width: 260px; 
+  height: 60px; 
+}
+
+.button--details:hover {
+  background-color: var(--color-yellow-dark); 
+}
+
+.button--details:active {
+  background-color: var(--color-yellow-light); 
+  border: 3px solid var(--color-yellow-light); 
+}
+
+  
+/* ---------------------------------------ШАПКА--------------------------------------- */
+.header {
+  position: sticky; /* Прикрепляет шапку к верху страницы при прокрутке */
+  top: 0; 
+  left: 0; 
+  width: 100%; /* Ширина на всю страницу */
+  height: 83px; 
+  background-color: var(--color-gray); 
+  z-index: 100; /* Уровень слоя — выше большинства других элементов */
+}
+
+.header__container {
+  display: flex; /* Располагает элементы в строку */
+  align-items: center; /* Центрирует элементы по вертикали */
+  justify-content: space-between; /* Разносит элементы по краям */
+  height: 100%; /* Высота контейнера такая же, как у шапки */
+}
+
+.logo { /* ЛОГОТИП */
+  height: 43px; 
+}
+
+.logo img {
+  height: 100%; 
+}
+
+.nav__list {
+  display: flex; /* Располагает навигационные пункты в строку */
+  gap: 25px; /* Отступ между пунктами меню */
+}
+
+.nav__link { /* ПУНКТЫ МЕНЮ */
+  font-family: var(--font-medium);
+  font-size: 14px;
+  text-transform: uppercase; 
+  color: var(--color-white); 
+  transition: color 0.3s ease; /* Плавное изменение цвета при наведении */
+}
+
+.nav__link:hover {
+  color: var(--color-yellow); 
+}
+
+.nav__link:active {
+  color: var(--color-yellow-dark); 
+}
+
+.phone { /* НОМЕР ТЕЛЕФОНА */
+  font-family: var(--font-medium);
+  font-size: 20px; 
+  padding-left: 25px; /* Отступ слева от предыдущего элемента */
+}
+
+.burger-menu { /* БУРГЕР-МЕНЮ */
+  display: none; /* Скрыт по умолчанию */
+  background: none; 
+  border: none; 
+  cursor: pointer; /* Курсор "палец", как у ссылки */
+  z-index: 101; /* Выше самой шапки — чтобы перекрывал nav */
+  padding: 0; /* Убирает внутренние отступы */
+  width: 30px; 
+  height: 30px; 
+  transition: transform 0.3s ease; 
+}
+
+.burger-menu.active {
+  transform: rotate(90deg); /* Поворачивает кнопку при активном состоянии */
+}
+
+.mobile-menu__list a { /* ПУНКТЫ БУРГЕР-МЕНЮ */
+  color: var(--color-white);
+  font-size: 14px;
+  font-family: var(--font-medium);
+  text-decoration: none; /* Убирает подчеркивание */
+}
+
+.nav-item__logo { /* ЛОГО БУРГЕР-МЕНЮ */
+  margin: 0 auto; /* Центрирует логотип */
+  display: none; /* Скрыто по умолчанию */
+}
+
+.nav-item__tel { /* НОМЕР ТЕЛЕФОНА БУРГЕР-МЕНЮ */
+  font-family: var(--font-medium);
+  text-decoration: none;
+  color: var(--color-yellow);
+  display: flex;
+  justify-content: center; /* Центрирует содержимое */
+  margin-top: 25px; /* Отступ сверху */
+  display: none;
+}
+  
+
+/* ---------------------------------------О НАС--------------------------------------- */
+.about {
+  background-color: var(--color-dark-gray); 
+}
+
+.about__images { 
+  display: flex; /* Располагает изображения в ряд */
+  justify-content: space-between; /* Равномерно распределяет пространство между изображениями */
+  gap: 20px; /* Отступ между изображениями */
+  margin: 0 0 25px; /* Отступ снизу секции */
+}
+
+.about__image-wrapper { /* КОНТРЕЙНЕР ДЛЯ ФОТО */
+  position: relative; /* Нужно для абсолютного позиционирования вложенного изображения при наведении */
+  width: calc(33.33% - 14px); /* Три колонки с учётом промежутков между ними */
+  height: 600px; 
+  overflow: hidden; /* Скрывает всё, что выходит за пределы контейнера */
+}
+
+.about__image { /* ФОТО */
+  width: 100%; /* Занимает всю ширину контейнера */
+  height: 100%; /* Занимает всю высоту контейнера */
+  object-fit: cover; /* Обрезает изображение, чтобы оно заполняло контейнер без искажения */
+  transition: transform 0.5s ease; 
+}
+
+.about__image--hover {
+  position: absolute; /* Абсолютное позиционирование поверх основного изображения */
+  top: 0; 
+  left: 0; 
+  opacity: 0; /* Сначала невидимо */
+  transition: opacity 0.5s ease; /* Плавная смена прозрачности */
+}
+
+.about__image-wrapper:hover .about__image--hover {
+  opacity: 1; /* Показывает изображение при наведении на контейнер */
+}
+
+.about__description { /* ОПИСАНИЕ */
+  font-family: var(--font-regular);
+  font-size: 21px; 
+  margin-bottom: 35px; /* Отступ снизу */
+  text-align: center; 
+  color: var(--color-white); 
+}
+
+.advantages { /* ПРЕИМУЩЕСТВА */
+  display: flex; /* Располагает блоки в ряд */
+  justify-content: space-between; /* Равномерное распределение между ними */
+  flex-wrap: wrap; /* Перенос на новую строку, если не хватает места */
+  gap: 20px; /* Расстояние между блоками */
+}
+
+.advantage { /* ПРЕИМУЩЕСТВО С ТЕКСТОМ */
+  display: flex; /* Контейнер с флекс-боксом */
+  flex-direction: column; /* Элементы идут сверху вниз */
+  align-items: center; 
+  width: calc(25% - 15px); /* Четыре блока в ряд с промежутками */
+}
+
+.advantage__icon img {
+  width: 70px; 
+  height: 70px; 
+}
+
+.advantage__text { /* ПОДПИСЬ ПРЕИМУЩЕСТВА */
+  font-family: var(--font-medium);
+  font-size: 14px; 
+  text-align: center; 
+  margin-top: 15px; /* Отступ сверху от иконки */
+  color: var(--color-white); 
+  text-transform: uppercase; 
+}
+
+
+/* ---------------------------------------ЗАЛЫ--------------------------------------- */
+.halls {
+  background-color: var(--color-gray); 
+}
+
+.halls__grid { /* ЗАЛЫ */
+  display: flex; /* Используем флекс-контейнер */
+  flex-wrap: wrap; /* Разрешаем перенос элементов */
+  row-gap: 25px; /* Отступ между строками элементов */
+  column-gap: 50px; /* Отступ между колонками элементов */
+  justify-content: center; /* Центрируем элементы по горизонтали */
+  align-items: center; /* Центрируем элементы по вертикали */
+}
+
+.hall-card { /* ЗАЛ */
+  width: 100%; /* Ширина карточки занимает 100% родительского контейнера */
+  width: calc(50% - 25px); /* Устанавливаем ширину карточки */
+  background-color: var(--color-white); 
+  overflow: hidden; /* Скрываем выходящее содержимое */
+  flex-direction: column; /* Располагаем элементы вертикально */
+}
+
+.hall-card__image-wrapper {
+  position: relative; /* Устанавливаем относительное позиционирование для вложенных элементов */
+  aspect-ratio: 635 / 380; /* Задаем соотношение сторон для изображения */
+}
+
+.hall-card__image {
+  width: 100%; /* Растягиваем изображение по ширине */
+  height: 100%; /* Растягиваем по высоте */
+  object-fit: cover; /* Обрезаем изображение, сохраняя пропорции */
+  transition: transform 0.5s ease; 
+}
+
+.hall-card__image--hover {
+  position: absolute; /* Размещаем поверх основного изображения */
+  top: 0;
+  left: 0;
+  opacity: 0; /* Прячем до наведения */
+  transition: opacity 0.5s ease; /
+}
+
+.hall-card__image-wrapper:hover .hall-card__image--hover {
+  opacity: 1; /* Показываем второе изображение при наведении */
+}
+
+.hall-card__content { /* ОПИСАНИЕ ЗАЛА */
+  padding: 25px 50px 95px 50px; /* Внутренние отступы */
+  position: relative; /* Для позиционирования кнопки */
+  height: 100%; /* Занимает всю высоту карточки */
+}
+
+.hall-card__header {
+  display: flex; /* Горизонтальное расположение заголовка и цены */
+  justify-content: space-between; /* Разносим элементы по краям */
+  margin-bottom: 25px; /* Отступ снизу */
+}
+
+.hall-card__title { /* НАЗВАНИЕ ЗАЛА */
+  font-family: var(--font-medium);
+  font-size: 24px; 
+  margin-right: 0; /* Убираем отступы по умолчанию */
+  white-space: nowrap;
+}
+
+.hall-card__price { /* СТОИМОСТЬ */
+  font-family: var(--font-semibold);
+  font-size: 24px; 
+  margin: 0; 
+  white-space: nowrap;
+}
+
+.hall-card__description { /* ОПИСАНИЕ */
+  font-family: var(--font-regular);
+  font-size: 14px; 
+  margin-bottom: 25px; /* Отступ от кнопки */
+}
+
+.hall-card .button--details { /* КНОПКА */
+  position: absolute; /* Абсолютное позиционирование кнопки */
+  right: 50px; /* Прижимаем к правому краю */
+}
+  
+
+/* ---------------------------------------ОБОРУДОВАНИЕ--------------------------------------- */
+.equipment {
+  background-color: var(--color-dark-gray);
+}
+
+.equipment__grid { 
+  display: flex; 
+  flex-wrap: wrap; /* Позволяет элементам переноситься на новую строку */
+  justify-content: center; /* Центрируем элементы по горизонтали */
+  gap: 25px; /* Отступ между элементами */
+}
+
+.equipment-card { /* ОБОРУДОВАНИЕ */
+  width: calc(20% - 20px); /* Ширина карточки — 20% от родительского контейнера с учётом отступа */
+  background-color: var(--color-white); 
+  overflow: hidden; /* Обрезка контента, выходящего за пределы карточки */
+}
+
+.equipment-card__image {
+  width: 100%; /* Изображение растягивается на всю ширину карточки */
+  min-height: 250px; 
+  object-fit: cover; /* Изображение обрезается, чтобы заполнить контейнер */
+  aspect-ratio: 1 / 1; /* Устанавливаем соотношение сторон 1:1 (квадратное изображение) */
+}
+
+.equipment-card__info {
+  padding: 20px; /* Внутренний отступ внутри блока с информацией */
+}
+
+.equipment-card__details { /* КОНТЕЙНЕР ДЛЯ КОЛИЧЕСТВА И ЦЕНЫ */
+  display: flex; /* Используем flexbox для размещения элементов внутри */
+  justify-content: space-between; /* Распределяем элементы по краям */
+  align-items: center; /* Выравниваем элементы по центру по вертикали */
+}
+
+.equipment-card__count, /* КОЛИЧЕСТВО И ЦЕНА */
+.equipment-card__price {
+  font-family: var(--font-regular);
+  font-size: 10px; 
+  white-space: nowrap; /* Запрещаем перенос строк в этих элементах */
+}
+
+.equipment-card__name { /* НАЗВАНИЕ */
+  font-family: var(--font-regular);
+  font-size: 14px; 
+  margin: 0; /* Убираем отступы */
+}
+  
+
+/* ---------------------------------------РАБОТЫ НАШИХ ФОТОГРАФОВ--------------------------------------- */
+.works {
+  background-color: var(--color-gray);
+}
+
+.works__grid { /* КАРТОЧКИ */
+  display: flex; /* Используем флекс-контейнер для упрощения выравнивания карточек */
+  flex-wrap: wrap; /* Разрешаем перенос карточек на новую строку при недостатке места */
+  justify-content: center; /* Центрируем карточки по горизонтали */
+  gap: 30px; /* Отступ между карточками */
+}
+
+.work-card { /* КАРТОЧКА */
+  flex: 1 1 calc(33.333% - 10px); /* Устанавливаем гибкую ширину карточки, чтобы занимать треть ширины контейнера с учетом отступа */
+  max-width: calc(33.333% - 20px); /* Ограничиваем максимальную ширину карточки для предотвращения переполнения */
+  background-color: var(--color-white);
+  overflow: hidden; /* Скрываем выходящее содержимое карточки */
+}
+
+.work-card__slider { /* КОНТЕЙНЕР С РАМКОЙ ДЛЯ ФОТО */
+  position: relative; /* Устанавливаем относительное позиционирование для вложенных элементов */
+  height: 482px;
+  cursor: pointer; /* Указываем, что элемент кликабельный */
+  padding: 35px 35px 45px 35px; /* Внутренние отступы для слайдера */
+}
+
+.work-card__slides { /* ФОТО */
+  position: relative; /* Устанавливаем относительное позиционирование для слайдов */
+  height: 100%;
+}
+
+.work-card__slide {
+  position: absolute; /* Абсолютное позиционирование для наложения слайдов */
+  top: 0; /* Привязываем к верхней части контейнера */
+  left: 0; /* Привязываем к левой части контейнера */
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Обеспечиваем заполнение слайда без искажений */
+  opacity: 0; /* Начальная непрозрачность слайда (невидимый) */
+  transition: opacity 0.5s ease;
+}
+
+.work-card__slide.active {
+  opacity: 1; /* Делаем активный слайд видимым */
+}
+
+.work-card__dots { /* ТОЧКИ */
+  position: absolute; /* Абсолютное позиционирование для точек навигации */
+  bottom: 20px;  /* Располагаем точки навигации внизу слайдера */
+  left: 50%; /* Центрируем по горизонтали */
+  transform: translateX(-50%); /* Корректируем положение для точного центрирования */
+  display: flex; /* Используем флекс для выравнивания точек */
+  gap: 8px; /* Отступ между точками навигации */
+}
+
+.work-card__dot { /* ТОЧКА */
+  width: 8px;
+  height: 8px;
+  border-radius: 50%; /* Делаем точки круглыми */
+  background-color: var(--color-black);
+  cursor: pointer; /* Указываем, что элемент кликабельный */
+  transition: background-color 0.3s ease;
+}
+
+.work-card__dot.active {
+  background-color: var(--color-yellow);
+}
+
+.work-card__info {
+  padding: 0px 16px 16px 16px; /* Внутренние отступы для информации о работе */
+}
+
+.work-card__location, /* ЛОКАЦИЯ И ФОТОГРАФ */
+.work-card__photographer {
+  font-family: var(--font-regular);
+  font-size: 14px;
+  margin: 0;
+  text-align: center;
+}
+
+.work-card__location {
+  margin-bottom: 6px; /* Отступ снизу */
+}
+  
+
+/* ---------------------------------------ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ--------------------------------------- */
+.services { 
+  background-color: var(--color-dark-gray);
+}
+
+.services__grid { 
+  display: flex; /* Используем флекс-контейнер для выравнивания карточек услуг */
+  flex-wrap: wrap; /* Позволяем карточкам переноситься на новую строку при недостатке места */
+  gap: 30px; /* Отступ между карточками */
+  justify-content: center; /* Центрируем карточки по горизонтали */
+  align-items: center; /* Центрируем карточки по вертикали */
+}
+
+.service-card { /* КАРТОЧКА УСЛУГИ */
+  width: calc(50% - 15px); /* Устанавливаем ширину карточки */
+  background-color: var(--color-white);
+  overflow: hidden; /* Скрываем выходящее содержимое карточки */
+}
+
+.service-card__slider { /* КОНТЕЙНЕР ДЛЯ СЛАЙДЕРОВ */
+   position: relative; /* Устанавливаем относительное позиционирование для вложенных элементов */
+  aspect-ratio: 690 / 584; /* Устанавливаем соотношение сторон для слайдера */
+  width: 100%; /* Растягивается на всю ширину карточки */
+  overflow: hidden; /* Скрываем выходящее содержимое слайдера */
+}
+
+.service-card__slides {
+  position: relative; /* Устанавливаем относительное позиционирование для слайдов */
+  height: 100%;
+}
+
+.service-card__slide {
+  position: absolute; /* Абсолютное позиционирование для наложения слайдов */
+  top: 0; /* Привязываем к верхней части контейнера */
+  left: 0; /* Привязываем к левой части контейнера */
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; /* Обеспечиваем заполнение слайда без искажений */
+  opacity: 0; /* Начальная непрозрачность слайда (невидимый) */
+  transition: opacity 0.5s ease; 
+}
+
+.service-card__slide.active {
+  opacity: 1; /* Делаем активный слайд видимым */
+}
+
+.service-card__arrow {  /* СТРЕЛКИ */
+  position: absolute; /* Абсолютное позиционирование для стрелок навигации */
+  top: 50%; /* Центрируем стрелки по вертикали */
+  transform: translateY(-50%); /* Корректируем положение для точного центрирования */
+  background: none; 
+  border: none; 
+  display: flex; /* Используем флекс для выравнивания содержимого стрелок */
+  cursor: pointer; /* Указываем, что элемент кликабельный */
+  z-index: 2; /* Устанавливаем уровень наложения для стрелок */
+  transition: background 0.3s ease; 
+  color: var(--color-white);
+}
+
+.service-card__arrow:hover {
+  color: var(--color-yellow);
+}
+
+.service-card__arrow:active {
+  color: var(--color-yellow-dark);
+}
+
+.service-card__arrow--prev {
+  left: 20px; /* Расположение стрелки "Назад" */
+}
+
+.service-card__arrow--next {
+  right: 20px; /* Расположение стрелки "Вперед" */
+}
+
+.service-card__content {
+  position: relative; /* Устанавливаем относительное позиционирование для содержимого карточки */
+  padding: 25px 45px 95px 45px; /* Внутренние отступы для содержимого карточки */
+}
+
+.service-card__title { /* НАЗВАНИЕ */
+  font-family: var(--font-medium);
+  font-size: 24px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.service-card__price { /* ЦЕНА */
+  font-family: var(--font-semibold);
+  font-size: 24px;
+  margin: 0;
+  margin-bottom: 15px;  /* Отступ снизу */
+  white-space: nowrap; /* Запрещаем перенос текста на новую строку */
+}
+
+.service-card__description-1, .service-card__description-2 { /* ОПИСАНИЕ */
+  font-family: var(--font-regular);
+  font-size: 20px;
+  margin-bottom: 20px; /* Отступ снизу для описания */
+}
+
+.service-card .button { /* КНОПКА */
+  position: absolute; /* Абсолютное позиционирование для кнопки */
+  bottom: 20px; /* Расположение кнопки внизу карточки */
+  right: 45px; /* Расположение кнопки справа */
+}
+
+
+/* ---------------------------------------FAQ--------------------------------------- */
+.faq {
+  background-color: var(--color-gray);
+}
+
+.faq__list { /* ВОПРОСЫ */
+   margin: 0 auto; /* Центрируем список вопросов */
+  display: flex; /* Используем флекс-контейнер для выравнивания элементов */
+  flex-direction: column; /* Располагаем элементы в колонку */
+  gap: 25px; /* Отступ между элементами списка */
+}
+
+.faq__item { /* ВОПРОС */
+  background-color: var(--color-white);
+  padding: 20px 25px; /* Внутренние отступы для элемента */
+}
+
+.faq__question { /* ВОПРОС И КНОПКА */
+  display: flex; /* Используем флекс для выравнивания вопроса и кнопки */
+  justify-content: space-between; /* Размещаем вопрос и кнопку на максимальном расстоянии */
+  align-items: center; /* Центрируем элементы по вертикали */
+  padding: 0; /* Убираем отступы */
+  cursor: pointer; /* Указываем, что элемент кликабельный */
+}
+
+.faq__question h3 { /* ТЕКСТ ВОПРОСА */
+  font-family: var(--font-regular);
+  font-size: 20px;
+  margin: 0; /* Убираем отступы */
+  white-space: normal; /* Обеспечиваем перенос текста при необходимости */
+  flex: 1 1 auto; /* Позволяем заголовку занимать свободное пространство */
+}
+
+.faq__toggle { /* КНОПКИ */
+  background: none; 
+  border: none; 
+  width: 40px; 
+  height: 22px; 
+  min-width: 40px; 
+  min-height: 22px; 
+  cursor: pointer; /* Указываем, что элемент кликабельный */
+  transition: transform 0.3s ease; 
+  transform-origin: center; /* Устанавливаем центр вращения для кнопки */
+}
+
+.faq__toggle img {
+  width: 100%;
+  height: 100%;
+}
+
+.faq__answer { /* ОТВЕТ */
+  max-height: 0; /* Начальная высота ответа (скрыт) */
+  overflow: hidden; /* Скрываем выходящее содержимое */
+  transition: max-height 0.5s ease;
+}
+
+.faq__line { /* ЛИНИЯ МЕЖДУ ВОПРОСОМ И ОТВЕТОМ*/
+  border: 1.5px solid var(--color-black); /* Рамка для разделения элементов */
+  margin-top: 20px; /* Отступ сверху для рамки */
+}
+
+.faq__answer p {
+  font-family: var(--font-regular);
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.faq__item.active .faq__toggle {
+  transform: rotate(180deg); /* Вращаем кнопку при активном элементе */
+}
+
+.faq__item.active .faq__answer {
+  max-height: 500px; /* Устанавливаем максимальную высоту для отображаемого ответа */
+}
+  
+
+/* ---------------------------------------КОНТАКТЫ--------------------------------------- */
+.footer {
+  background-color: var(--color-dark-gray);
+  padding-top: 40px; /* Отступ сверху */
+  padding-bottom: 40px; /* Отступ снизу */
+  color: var(--color-white);
+}
+
+.contacts__content { /* КОНТЕЙНЕР С КАРТОЙ */
+  margin-bottom: 25px; /* Отступ снизу для содержимого контактов */
+}
+
+.contacts__info { /* КОНТЕЙНЕР С КОНТАКТАМИ */
+  display: flex; /* Используем флекс-контейнер для выравнивания информации */
+  justify-content: space-between; /* Размещаем элементы на максимальном расстоянии */
+  align-items: center; /* Центрируем элементы по вертикали */
+  flex-wrap: wrap; /* Позволяем элементам переноситься на новую строку */
+}
+
+.contacts__social { /* КОНТЕЙНЕР С СОЦ. СЕТЯМИ */
+   display: flex; /* Используем флекс для выравнивания социальных иконок */
+  flex-direction: column; /* Располагаем иконки в колонку */
+  gap: 10px; /* Отступ между иконками */
+}
+
+.contacts__subtitle { /* ПОДПИСИ К СОЦ. СЕТЯМИ */
+  font-family: var(--font-medium);
+  font-size: 14px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.social-icons { /* ИКОНКИ СОЦ. СЕТЕЙ */
+  display: flex; /* Используем флекс для выравнивания социальных иконок */
+  gap: 10px; /* Отступ между иконками */
+}
+
+.social-icon { /* ИКОНКА */
+  width: 45px;
+  height: 45px;
+  display: flex; /* Используем флекс для центрирования содержимого */
+  align-items: center; /* Центрируем содержимое по вертикали */
+  justify-content: center; /* Центрируем содержимое по горизонтали */
+  transition: background-color 0.3s ease; 
+  border-radius: 5px; /* Закругленные углы для иконки */
+}
+
+.social-icon:hover {
+  background-color: var(--color-white);
+}
+
+.social-icon img {
+  width: 45px;
+  height: 45px;
+}
+
+.contacts__address,
+.contacts__links {
+  display: flex; /* Используем флекс для выравнивания */
+  flex-direction: column; /* Располагаем элементы в колонку */
+}
+
+.contacts__address { /* АДРЕС */
+  text-align: center; /* Центрируем текст адреса */
+  margin-right: 10px; /* Отступ справа */
+  margin-left: 50px; /* Отступ слева */
+}
+
+.vertical__line { /* ЛИНИЯ */
+  border-left: 2px solid var(--color-white); /* Вертикальная линия для разделения */
+  height: 100px;
+}
+
+.contacts__links { /* КОНТАКТЫ */
+  text-align: right; /* Выравниваем текст вправо */
+  gap: 10px; /* Отступ между ссылками */
+  margin-left: 10px; /* Отступ слева */
+}
+
+.contacts__address .contacts__text {
+  font-family: var(--font-medium);
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align: center; /* Центрируем текст адреса */
+}
+
+.contacts__text a {
+  font-family: var(--font-medium);
+  text-decoration: none;  /* Убираем подчеркивание у ссылок */
+  color: var(--color-yellow);
+}
+
+.contacts__link-label { /* НАПИСАТЬ/ЗАКАЗАТЬ */
+  font-family: var(--font-regular);
+  display: block; /* Отображаем метку ссылки как блочный элемент */
+  font-size: 12px; 
+  color: var(--color-white); 
+  text-transform: uppercase; /* Приводим текст к верхнему регистру */
+  letter-spacing: 0.5px; /* Увеличиваем межбуквенное расстояние */
+  margin-top: 2px; /* Отступ сверху для метки ссылки */
+}
+
+.contacts__address--wrap { /* КОНТЕЙНЕР С АДРЕСОМ */
+  flex-direction: row; /* Располагаем элементы в ряд */
+  align-items: center; /* Центрируем элементы по вертикали */
+  gap: 25px; /* Отступ между элементами */
+}
+
+.contacts__links--wrap { /* КОНТЕЙНЕР С КОНТАКТАМИ */
+  display: flex; /* Используем флекс для выравнивания ссылок */
+  gap: 20px; /* Отступ между ссылками */
+}
